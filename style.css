@@ -1,0 +1,34 @@
+body{
+    background-color: black;
+    color: white;
+}
+
+a{
+    color: pink;
+}
+
+ul{
+    list-style: none;
+}
+
+li{
+    display: inline-block;
+    margin: 0 8px;
+    font-size: 16px;
+}
+
+.contact-foot{
+    margin-top: 480px;
+}
+
+.contact-main{
+    margin-top: 50px;
+}
+
+.about-foot{
+    margin-top: 480px;
+}
+
+.about-main{
+    margin-top: 50px;
+}
